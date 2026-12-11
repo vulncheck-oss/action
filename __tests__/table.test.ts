@@ -105,7 +105,7 @@ describe('table', () => {
         cells: [
           {
             value: 'CVE-2021-1234',
-            link: 'https://vulncheck.com/browse/cve/CVE-2021-1234',
+            link: 'https://console.vulncheck.com/cve/CVE-2021-1234',
           },
         ],
       },
@@ -114,7 +114,7 @@ describe('table', () => {
     const result = table(headers, tableRows)
 
     expect(result).toContain(
-      '[CVE-2021-1234](https://vulncheck.com/browse/cve/CVE-2021-1234)',
+      '[CVE-2021-1234](https://console.vulncheck.com/cve/CVE-2021-1234)',
     )
   })
 })
@@ -132,7 +132,7 @@ describe('rows', () => {
     expect(result[0].removed).toBe(false)
     expect(result[0].cells[0].value).toBe(baseVuln.name)
     expect(result[0].cells[2].link).toBe(
-      `https://vulncheck.com/browse/cve/${baseVuln.cve}`,
+      `https://console.vulncheck.com/cve/${baseVuln.cve}`,
     )
   })
 
