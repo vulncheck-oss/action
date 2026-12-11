@@ -30,3 +30,8 @@ updates:
       # to ESM first.
       - dependency-name: '@actions/core'
         update-types: ['version-update:semver-major']
+      # Same for @actions/github: 9+ is ESM-only, and 8 depends on the ESM-only
+      # @octokit/core 7. Its undici is kept patched by the override in
+      # package.json instead.
+      - dependency-name: '@actions/github'
+        update-types: ['version-update:semver-major']
