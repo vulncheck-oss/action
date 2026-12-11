@@ -60,7 +60,7 @@
     "@actions/exec": "^1.1.1",
     "@actions/github": "^6.0.1",
     "@octokit/action": "^8.0.4",
-    "@octokit/types": "^13.5.0",
+    "@octokit/types": "^19.0.0",
     "axios": "^1.14.0",
     "form-data": "^4.0.5",
     "undici": "^8.0.0"
