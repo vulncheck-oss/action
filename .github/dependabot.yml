@@ -24,3 +24,9 @@ updates:
         dependency-type: production
         update-types:
           - patch
+    ignore:
+      # @actions/core 2+ is ESM-only. This action is bundled as CommonJS by
+      # ncc, which can't resolve it, so moving up needs the action converted
+      # to ESM first.
+      - dependency-name: '@actions/core'
+        update-types: ['version-update:semver-major']
