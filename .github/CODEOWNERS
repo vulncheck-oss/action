@@ -1,0 +1,5 @@
+# Owners are requested for review on pull requests that touch their paths.
+# The last matching pattern wins.
+
+# Default
+* @vulncheck-oss/oss-maintainers
